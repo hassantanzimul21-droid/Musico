@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+.cxx/
+.externalNativeBuild/
+
+# Android signing material
+*.jks
+*.keystore
+keystore.properties
+
+# Rust
+target/
+**/*.rs.bk
+
+# Native build output
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.tmp
+
+# Logs
+*.log
